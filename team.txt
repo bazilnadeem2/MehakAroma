@@ -1,0 +1,7 @@
+Project Title: Mehak Aroma - Website Development Using HTML, CSS and JavaScript
+Course: Web Technology - Project Module 1, Task 1
+
+Group Members
+-------------
+1. Muhammad Bazil Nadeem - Roll No: F2024-0940
+

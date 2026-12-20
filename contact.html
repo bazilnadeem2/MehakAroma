@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Mehak Aroma by phone, email or the contact form.">
+  <title>Contact Us | Mehak Aroma</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="images/logo.svg" alt="Mehak Aroma lotus logo" class="brand-logo">
+        <span>MEHAK AROMA</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="products.html">Our Products</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>Contact Us</h1>
+        <p>Questions about a product or an order? We would love to hear from you.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-layout">
+
+        <!-- Contact details -->
+        <div>
+          <div class="info-card">
+            <h3>Location</h3>
+            <p>BNU<br>13km from Thokar Niaz Baig, Riwand Road</p>
+          </div>
+          <div class="info-card">
+            <h3>Hours</h3>
+            <p>Monday &ndash; Friday<br>11am &ndash; 11pm</p>
+          </div>
+          <div class="info-card">
+            <h3>Phone</h3>
+            <p><a href="tel:03123456789">03123456789</a></p>
+          </div>
+          <div class="info-card">
+            <h3>Email</h3>
+            <p><a href="mailto:mehakaroma.pk@gmail.com">mehakaroma.pk@gmail.com</a></p>
+          </div>
+        </div>
+
+        <!-- Contact form (validated by js/script.js) -->
+        <div class="form-box">
+          <h2>Send Us a Message</h2>
+
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" placeholder="e.g. Ayesha Khan" autocomplete="name">
+              <span class="error-msg"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email">
+              <span class="error-msg"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone (optional)</label>
+              <input type="tel" id="phone" name="phone" placeholder="03123456789" autocomplete="tel">
+              <span class="error-msg"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject *</label>
+              <select id="subject" name="subject">
+                <option value="">-- Choose a subject --</option>
+                <option value="product">Product question</option>
+                <option value="order">Order or delivery</option>
+                <option value="other">Something else</option>
+              </select>
+              <span class="error-msg"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" rows="5" maxlength="500" placeholder="How can we help you?"></textarea>
+              <span class="error-msg"></span>
+              <small id="char-count">0 / 500</small>
+            </div>
+
+            <button type="submit" class="btn">Send Message</button>
+          </form>
+
+          <div class="success-box" id="success-box">
+            <div class="tick">&#10003;</div>
+            <h3>Thank you, <span id="success-name"></span>!</h3>
+            <p>Your message has been received. We will get back to you soon.</p>
+            <a href="products.html" class="btn btn-small">Back to Products</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Mehak Aroma</h4>
+        <p>Ultrasonic air diffusers and pure essential oils for homes, offices and cars all over Pakistan.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="products.html">Our Products</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Visit &amp; Contact</h4>
+        <ul>
+          <li>BNU, 13km from Thokar Niaz Baig, Riwand Road</li>
+          <li>Monday &ndash; Friday, 11am &ndash; 11pm</li>
+          <li>Call: <a href="tel:03123456789">03123456789</a></li>
+          <li>Email: <a href="mailto:mehakaroma.pk@gmail.com">mehakaroma.pk@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; <span id="year">2026</span> Mehak Aroma. All rights reserved.</div>
+  </footer>
+
+  <button class="to-top" aria-label="Back to top">&#8593;</button>
+  <script src="js/script.js"></script>
+</body>
+</html>
